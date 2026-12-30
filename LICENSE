@@ -1,8 +1,35 @@
-This repository holds no code of its own. It redistributes third-party speech
-models, unchanged, for the Entzun app. Each model stays under its own licence,
-held by its own authors; nothing here is claimed by the Entzun project.
+This repository redistributes third-party speech models for the Entzun app.
 
-- Zipformer Thai (2024-06-20): Apache License 2.0, by Yifan Yang and the k2-fsa
-  project, exported to ONNX by sherpa-onnx. Full text:
-  licences/zipformer-thai-LICENSE (also inside the release archive as LICENSE).
-  The upstream model carries no NOTICE file.
+Models
+------
+
+Each model stays under its own licence, held by its own authors. The Entzun
+project claims no copyright over any model and changes none of their files:
+it only selects which upstream files go into an archive.
+
+- Zipformer Thai (2024-06-20), release zipformer-thai-2024-06-20:
+  Apache License 2.0, by Yifan Yang and the k2-fsa project (icefall), exported
+  to ONNX by the sherpa-onnx project. Full text: licences/zipformer-thai-LICENSE,
+  also inside the release archive as LICENSE. Neither the upstream model nor
+  the sherpa-onnx archive carries a NOTICE file. The model was trained on the
+  GigaSpeech2 dataset, whose audio has its own access terms; see "Licences" in
+  README.md.
+
+The repository's own files
+--------------------------
+
+The text and scripts written for this repository (README.md, this file,
+scripts/ and models/*/README.md) are
+
+  Copyright 2026 the Entzun project
+
+  Licensed under the Apache License, Version 2.0 (the "License"); you may not
+  use these files except in compliance with the License. You may obtain a copy
+  of the License in licences/Apache-2.0.txt or at
+  http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
+  WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the
+  License for the specific language governing permissions and limitations
+  under the License.
