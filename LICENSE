@@ -1,4 +1,5 @@
-This repository redistributes third-party speech models for the Entzun app.
+This repository redistributes third-party speech models, and programs built
+from third-party source, for the Entzun app.
 
 Models
 ------
@@ -15,11 +16,25 @@ it only selects which upstream files go into an archive.
   GigaSpeech2 dataset, whose audio has its own access terms; see "Licences" in
   README.md.
 
+Tools
+-----
+
+Each program stays under its own licence, held by its own authors. The
+Entzun project changes none of their source: it only chooses the build
+configuration.
+
+- FFmpeg 9.1, audio only, for Windows x64, release
+  ffmpeg-9.1-audio-windows-x64-1: GNU Lesser General Public License, version
+  2.1 or later, by the FFmpeg developers. Built from the unmodified release
+  tarball https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz with no GPL, nonfree
+  or external parts enabled. Full text: licences/LGPL-2.1.txt, also inside
+  the release archive as COPYING.LGPLv2.1, beside FFmpeg's LICENSE.md.
+
 The repository's own files
 --------------------------
 
 The text and scripts written for this repository (README.md, this file,
-scripts/ and models/*/README.md) are
+scripts/, tools/ and models/*/README.md) are
 
   Copyright 2026 the Entzun project
 
