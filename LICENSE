@@ -1,0 +1,8 @@
+This repository holds no code of its own. It redistributes third-party speech
+models, unchanged, for the Entzun app. Each model stays under its own licence,
+held by its own authors; nothing here is claimed by the Entzun project.
+
+- Zipformer Thai (2024-06-20): Apache License 2.0, by Yifan Yang and the k2-fsa
+  project, exported to ONNX by sherpa-onnx. Full text:
+  licences/zipformer-thai-LICENSE (also inside the release archive as LICENSE).
+  The upstream model carries no NOTICE file.
